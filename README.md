@@ -1,6 +1,6 @@
 # Transformer Language Modeling
 
-CSE 5525: Natural Language Processing | The Ohio State University
+Natural Language Processing
 
 ## Overview
 
